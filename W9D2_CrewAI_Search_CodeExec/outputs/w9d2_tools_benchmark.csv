@@ -1,0 +1,3 @@
+Configuration,Web_Search,Safe_Code_Exec,Sources_Cited,Claims_Verified,Verification_Accuracy,Latency_ms
+"Baseline (Offline Data, No Code Exec)",False,False,0,0/2,0.0,14.21
+Web Search + Safe Code Exec,True,True,2,4/4,1.0,14.68
