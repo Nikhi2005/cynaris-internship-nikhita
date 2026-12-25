@@ -1,0 +1,3 @@
+Run_Configuration,Web_Tool,Citations,Grounding_Score,Completeness,Latency_ms
+Baseline Crew (No Tools),False,0,0.52,0.65,18.5
+Web-Search Enabled Crew,True,3,0.96,0.94,18.69
