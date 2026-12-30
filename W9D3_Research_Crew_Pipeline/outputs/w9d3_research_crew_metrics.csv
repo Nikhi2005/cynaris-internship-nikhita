@@ -1,0 +1,3 @@
+Pipeline_Mode,Search_Enabled,Citations,Citation_Coverage,Faithfulness,Completeness,Latency_ms
+Offline Baseline Pipeline,False,0,0.0,0.68,0.72,16.42
+Web-Search Enabled Pipeline,True,6,1.0,0.945,1.0,17.12
