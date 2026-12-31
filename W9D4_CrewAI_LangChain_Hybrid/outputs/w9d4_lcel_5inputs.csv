@@ -1,0 +1,6 @@
+Input_ID,Topic,Category,Schema_Valid,Latency_ms
+LCEL_1,LCEL Pipeline,Architecture,True,8.42
+LCEL_2,ConversationBufferMemory,Memory,True,8.41
+LCEL_3,ReAct Pattern,Agentic Reasoning,True,8.41
+LCEL_4,CrewAI Hybrid,Orchestration,True,8.4
+LCEL_5,OutputParser,Validation,True,8.4

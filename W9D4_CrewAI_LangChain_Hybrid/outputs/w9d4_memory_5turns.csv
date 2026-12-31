@@ -1,0 +1,6 @@
+Turn,Human_Input,AI_Response,Buffer_Size,Turn1_Context_Retained
+1,"Hi, I am Nikhita working on Week 9 Day 4 at Cynaris.",Hello Nikhita! Ready to assist with your Week 9 Day 4 hybrid agent tasks.,1,True
+2,We are combining CrewAI with LangChain today.,Noted: CrewAI handles multi-agent orchestration while LangChain provides LCEL chains and tools.,2,True
+3,Which memory module are we testing across 5 turns?,We are testing ConversationBufferMemory with a 5-turn buffer window.,3,True
+4,What is my name and company from Turn 1?,Your name is Nikhita and you are interning at Cynaris Solutions.,4,True
+5,Summarize our entire 5-turn session state.,Session verified: Nikhita at Cynaris built a CrewAI + LangChain hybrid agent with 5-turn memory.,5,True
