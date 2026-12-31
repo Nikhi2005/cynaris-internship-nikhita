@@ -1,0 +1,15 @@
+{
+  "mlflow_run_id": "local_mlops_run_42",
+  "seed": 42,
+  "ollama_runtime_detected": false,
+  "total_revisions": 1,
+  "total_latency_ms": 3012.94,
+  "ragas_scores": {
+    "faithfulness": 0.9069,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.925,
+    "citation_recall": 1.0,
+    "overall_quality": 0.9515,
+    "passed_gate": true
+  }
+}
