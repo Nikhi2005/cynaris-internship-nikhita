@@ -1,0 +1,18 @@
+{
+  "SRC-01": {
+    "title": "CrewAI Multi-Agent Role Orchestration Architecture (2026)",
+    "content": "CrewAI structures autonomous multi-agent workflows around explicit roles, goals, backstories, and scoped tools. By separating the Researcher, Analyst/Writer, and Quality Reviewer roles, tasks achieve modular specialization and verifiable handoffs."
+  },
+  "SRC-02": {
+    "title": "LangGraph Stateful Cyclical Workflows & Quality Gates",
+    "content": "LangGraph models agent pipelines as typed state graphs with conditional edges. Unlike linear chains, LangGraph enables deterministic revision loops where a draft failing a quality gate routes back to the Writer node with targeted feedback."
+  },
+  "SRC-03": {
+    "title": "Ragas Automated Evaluation for Faithfulness & Citation Recall",
+    "content": "Ragas evaluates generated reports across four core dimensions: Faithfulness (claim entailment against retrieved context), Answer Relevancy, Context Precision, and Citation Recall. Production gates typically require faithfulness >= 0.85."
+  },
+  "SRC-04": {
+    "title": "MLflow & MLOps Observability for Agentic Pipelines",
+    "content": "MLflow tracks every agent execution run by logging deterministic seeds, hyperparameters, node latencies, Ragas quality metrics, and final Markdown/JSON report artifacts for reproducible CI/CD auditing."
+  }
+}

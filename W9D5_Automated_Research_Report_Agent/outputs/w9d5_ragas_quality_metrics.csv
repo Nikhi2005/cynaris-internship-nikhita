@@ -1,0 +1,2 @@
+faithfulness,answer_relevancy,context_precision,citation_recall,overall_quality,passed_gate
+0.9069,1.0,0.925,1.0,0.9515,True

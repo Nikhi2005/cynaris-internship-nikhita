@@ -1,0 +1,6 @@
+Step,Node,Status,Latency_ms
+1,research_node (CrewAI Researcher),Collected 4 cited evidence blocks,6.86
+2,write_node (CrewAI Writer v0),Generated Markdown draft (0 citations),8.44
+3,evaluate_node (Ragas Quality Gate),Faithfulness=0.9410 | FAIL -> Route back to write_node,5.76
+4,write_node (CrewAI Writer v1),Generated Markdown draft (4 citations),8.23
+5,evaluate_node (Ragas Quality Gate),Faithfulness=0.9069 | PASS -> Route to END,5.34
